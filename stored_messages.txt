@@ -1,0 +1,12 @@
+=== Message 3 ===
+Message ID: 7562790777
+Message Hash: 75:3:ISCHOOL
+Recipient: +5679
+Message: I an going to school
+------------------------
+=== Message 3 ===
+Message ID: 6233
+Message Hash: 62:3:THISMARKS
+Recipient: +5678976
+Message: This is my last text, please increase the marks
+------------------------
