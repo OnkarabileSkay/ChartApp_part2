@@ -245,7 +245,7 @@ public class Part2
     {
         return storedUsername.length() <= 5 && storedUsername.contains("_");
     }
-    
+    //Method tha checks if the users password meets the requirement
     public static boolean checkPasswordComplexity(String userPassword)
     {
         boolean hasUppercase = false;
@@ -263,7 +263,7 @@ public class Part2
 
         return userPassword.length() >= 8 && hasUppercase == true && hasDigit == true && hasSpecial == true;
     }
-    
+    //Method that checks the users cell number if it meats the requirement
     public static boolean checkCellNumber(String userCellNumber)
     {
         if (userCellNumber.startsWith("+27") == false)
@@ -282,7 +282,7 @@ public class Part2
 
         return true;
     }
-    
+    // Method that logs in the user
     public static boolean loginUser(String storedUsername, String storedPassword)
     {
         return storedUsername.equals(userName) && storedPassword.equals(password);
