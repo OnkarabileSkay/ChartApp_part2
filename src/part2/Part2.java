@@ -44,7 +44,7 @@ public class Part2
             if (loginSuccess == true)
             {
                 System.out.println("Welcome back " + firstName + " " + lastName + ", it is great to see you again.");
-                // After login, start the messaging app
+                // After login, start the messaging class
                 messagingMethod(scanner);
             }
         }

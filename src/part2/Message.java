@@ -92,10 +92,10 @@ public class Message {
             return "No messages sent yet.";
         }
         
-        String allMessages = "\n=== ALL SENT MESSAGES ===\n";
+        String allMessages = "\n ALL SENT MESSAGES\n";
         for (int i = 0; i < numberOfMessages; i++) {
             allMessages = allMessages + savedMessages[i] + "\n";
-            allMessages = allMessages + "-------------------\n";
+            allMessages = allMessages + "\n";
         }
         return allMessages;
     }
